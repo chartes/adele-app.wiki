@@ -1,6 +1,6 @@
 `@role_required(*role_names)` is a Python decorator that will check the user roles to ensure s·he has the right to access a given resource.
 
-If the user doesn't have the required roles, it will be either redirected to "/" if s·he is anonymous, either given a JSON response with a 401 status @auth.login_required is also used.
+If the user doesn't have the required roles or is anonymous, it will be either redirected to "/", either given a JSON response with a 401 status @auth.login_required is also used.
 
 Examples:
 
